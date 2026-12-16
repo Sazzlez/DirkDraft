@@ -3,7 +3,9 @@
 Jede Version hier ist ein Release auf https://github.com/Sazzlez/DirkDraft/releases; installierte
 Kopien melden sie beim nächsten Start.
 
-## Noch nicht veröffentlicht
+## 2.4.0 — 2026-12-16
+
+Anlass war der Wunsch nach einer Skala, die aussagekräftig sagt, wer im Teamfight stärker ist.
 
 - **Die Skala „Du gegen …“ kennt die Champions und den Spielabschnitt.** In den ersten Leveln zählt
   ein Level- oder Item-Vorsprung viel mehr als später; bisher rechnete die Skala überall mit den
