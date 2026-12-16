@@ -1,7 +1,8 @@
 # DirkDraft 2.0 „Board“ — Bestandsaufnahme und Spezifikation (M0)
 
 Stand 06.11.2026, Branch `redesign/board`. Grundlage: README, CHANGELOG, `docs/modellpruefung.md`,
-`docs/opgg-schnittstelle.md`, `docs/augments.md`, `docs/optimierungspotenzial.md`, die
+`docs/opgg-schnittstelle.md`, `docs/augments.md`, `docs/optimierungspotenzial.md` (abgearbeitet, seit
+16.12.2026 nur noch in der Git-Geschichte), die
 Memory-Einträge des Projekts und eine Code-Inventur von `src/` (nicht vom README abgeschrieben).
 Was 1.5 kann, steht hier vollständig; was 2.0 daraus macht, steht jeweils als **2.0:** dahinter.
 
